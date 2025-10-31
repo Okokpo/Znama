@@ -1,0 +1,27 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/bloodball/-back-ups-for-libs/main/wizard"))()
+
+local UgcWindow = Library:NewWindow("NoobRoblox")
+
+-- 📜 TAB: SCRIPT
+local SCRIPTSection = UgcWindow:NewSection("Supported games")
+
+-- 🧭 Quest 1
+SCRIPTSection:CreateButton("", function()
+    local player = game.Players.LocalPlayer
+    local character = player.Character or player.CharacterAdded:Wait()
+
+    local targetCFrame = CFrame.new(
+        -1076.0061, -51.7469788, -10.1474504,
+        -1, 8.74227766e-08, 0,
+        8.74227766e-08, 1, 8.74227766e-08,
+        7.64274186e-15, 8.74227766e-08, -1
+    )
+
+    character:WaitForChild("HumanoidRootPart").CFrame = targetCFrame
+    print("✅ Teleported to start position.")
+end)
+
+-- 🧭 Quest 2
+SCRIPTSection:CreateButton("Quest 2", function()
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
+end)
