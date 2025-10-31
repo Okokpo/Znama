@@ -3,10 +3,10 @@ local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/blood
 local UgcWindow = Library:NewWindow("NoobRoblox")
 
 -- 📜 TAB: SCRIPT
-local SCRIPTSection = UgcWindow:NewSection("Supported games")
+local SCRIPTSection = UgcWindow:NewSection("Quest")
 
 -- 🧭 Quest 1
-SCRIPTSection:CreateButton("", function()
+SCRIPTSection:CreateButton("Quest1", function()
     local player = game.Players.LocalPlayer
     local character = player.Character or player.CharacterAdded:Wait()
 
